@@ -56,7 +56,7 @@ Plateforme de musculation full-stack : programmes d'entraînement, journal de s�
 
 ### Autres projets
 
-- **BiblioWeb** · [Code](https://github.com/Aziz481450/BiblioWeb) · [Démo](https://biblio-web-gamma.vercel.app) : gestion de bibliothèque Flask + SQLite avec chatbot Gemini et mode local hors ligne.
+- **BiblioWeb** · [Code](https://github.com/Aziz481450/BiblioWeb) : gestion de bibliothèque Flask + SQLite avec chatbot Gemini et mode local hors ligne.
 - **Centre Malek** · [Code](https://github.com/Aziz481450/centre.malek) · [Démo](https://centremalek.vercel.app) : site vitrine multilingue FR / EN / AR pour un centre de formation, React + Vite + Tailwind.
 - **Palestine Solidarity** · [Démo](https://palestin.vercel.app) : plateforme de collecte de dons responsive (HTML/CSS/JS).
 - **BudgetFlow** : gestion de finances personnelles en PHP 8.3 (MVC, PostgreSQL 16, Docker, Chart.js) avec assistant Ollama branché sur les transactions réelles. Code non public.
