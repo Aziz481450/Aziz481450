@@ -1,82 +1,94 @@
 # Mohamed Aziz Ben Hmida
 
-**Développeur Full-Stack — Web & Logiciel** · Tunis, Tunisie
+**Développeur Full-Stack · Web & IA appliquée**  
+Tunis, Tunisie · [LinkedIn](https://www.linkedin.com/in/mohamed-aziz-benhamida-b795b633b/) · [E-mail](mailto:mohamedazizbenhmida04@gmail.com) · [CV PDF](./CV_Mohamed_Aziz_Ben_Hmida_FR.pdf)
 
-Étudiant en cycle ingénieur informatique à **ITEAM Université** (cours du soir),
-licence en Développement des Systèmes d'Information à l'**ISET Zaghouan**.
-Je conçois des applications web complètes, de la base de données à l'interface
-utilisateur, avec une expertise croissante en **intelligence artificielle
-appliquée** : modèles de langage locaux (Ollama), chatbots contextuels et
-API Gemini.
+Je conçois des applications web complètes, de la base de données à l'interface : Django, React, Node.js, ASP.NET Core. J'intègre aussi de l'IA dans mes produits, avec Ollama en local ou l'API Gemini pour un chatbot contextuel.
 
-🎯 Actuellement à la recherche d'un **stage**, d'une **alternance** ou d'un
-**master** pour approfondir mon expertise en ingénierie logicielle et IA appliquée.
+Étudiant en cycle ingénieur informatique à l'ITEAM Université (cours du soir), diplômé d'une licence en Développement des Systèmes d'Information à l'ISET Zaghouan. **Je cherche un stage, une alternance ou un master en ingénierie logicielle et IA appliquée.**
 
-[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://github.com/Aziz481450)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://github.com/Aziz481450)
 [![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)](https://github.com/Aziz481450)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)](https://github.com/Aziz481450)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)](https://github.com/Aziz481450)
-[![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)](https://github.com/Aziz481450)
+[![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)](https://github.com/Aziz481450)
+[![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)](https://github.com/Aziz481450)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)](https://github.com/Aziz481450)
 
-## Projets principaux
+## Projets à la une
 
-- **[Tunisia Heritage Intelligence](https://github.com/Aziz481450/historique-tunisien)** —
-  Plateforme de valorisation du patrimoine tunisien, déployée en production
-  (Django, PythonAnywhere) : bibliothèque numérique de livres historiques,
-  API REST, chatbot IA bilingue français/arabe (Ollama en local avec bascule
-  vers l'API Gemini) incarnant des personnages historiques, générateur de
-  scripts documentaires et module de dons.
-- **[Souk Zitouna](https://github.com/Aziz481450/eddar-souk-zitouna)** —
-  E-commerce d'artisanat tunisien : frontend React (Vite, Tailwind) connecté
-  à un backend ASP.NET Core 8 avec authentification JWT et MongoDB, panneau
-  d'administration (commandes, stocks, analyses Recharts, livraisons) et
-  cartes interactives OpenStreetMap.
-- **[SAFE — erp_finance](https://github.com/Aziz481450/erp_finance)** — ERP de
-  pilotage financier consolidé : comptabilité générale, contrôle de gestion,
-  budget & forecast, trésorerie, fiscalité, paie et reporting groupe.
-- **Shoply** *(dépôt privé)* — Boutique e-commerce tunisienne d'accessoires
-  Bluetooth et mobiles : catalogue, commandes, back-office sécurisé,
-  messagerie clients temps réel, notifications et assistant IA.
-  React + Express + PostgreSQL.
-- **[Karriery](https://github.com/Aziz481450/Stage-karriery-)** — Plateforme
-  de rédaction et d'analyse de CV par IA, mise en relation avec des rédacteurs
-  experts et messagerie temps réel.
-- **BudgetFlow** — Application de gestion de finances personnelles en PHP 8.3
-  (architecture MVC conteneurisée Docker, PostgreSQL 16) : tableau de bord
-  analytique Chart.js, assistant conversationnel Ollama exploitant les
-  données financières réelles, authentification sécurisée (sessions, bcrypt, CSRF).
+### Tunisia Heritage Intelligence · [Code](https://github.com/Aziz481450/historique-tunisien)
 
-## Compétences techniques
+Plateforme Django déployée en production (HTTPS) pour valoriser le patrimoine tunisien : bibliothèque numérique, panneau d'administration, API REST et module de dons.
 
-- **Langages :** Python · JavaScript · TypeScript · PHP · Java · C# · C++ · SQL
-- **Frontend :** React · HTML5 · CSS3 · Tailwind CSS · Bootstrap · design responsive
-- **Backend :** Django · Node.js / Express · ASP.NET Core · PHP · API REST · architecture MVC
-- **Bases de données :** PostgreSQL · MongoDB · MySQL · SQLite
-- **Intelligence artificielle :** intégration de LLM (Ollama en local, API Gemini), chatbots conversationnels contextuels
-- **DevOps & outils :** Docker · Nginx · Git / GitHub · déploiement cloud (PythonAnywhere) · Agile / Scrum
-- **Sécurité applicative :** authentification JWT, hachage bcrypt, protection CSRF, gestion des rôles utilisateurs
+- Chatbot IA bilingue français / arabe qui incarne des personnages historiques tunisiens (Hannibal Barca, Ibn Khaldoun, Habib Bourguiba...).
+- LLM local avec Ollama et bascule automatique vers l'API Gemini quand le modèle local est indisponible.
+- Générateur de scripts narratifs pour vidéos documentaires.
+
+`Django` `Python` `Ollama` `Gemini` `MySQL` `Docker`
+
+### Souk Zitouna · [Code](https://github.com/Aziz481450/eddar-souk-zitouna)
+
+E-commerce d'artisanat tunisien, du catalogue à l'administration des commandes.
+
+- Frontend React (Vite, Tailwind) relié à une API ASP.NET Core 8, MongoDB et authentification JWT.
+- Administration des commandes, du stock et des ventes, analyses Recharts et cartes OpenStreetMap.
+- Stack conteneurisée avec Docker Compose.
+
+`React` `ASP.NET Core 8` `MongoDB` `JWT` `Docker`
+
+### Karriery · [Code](https://github.com/Aziz481450/Stage-karriery-)
+
+Plateforme carrière développée en binôme pendant mon stage full-stack chez Karriery (2026–présent, convention ITEAM Université).
+
+- Analyse de CV par IA, mise en relation avec des rédacteurs experts et suivi des dossiers.
+- Messagerie temps réel avec Socket.IO ; API Node.js / Express et interface React.
+
+`React` `Node.js` `Express` `Socket.IO` `MySQL`
+
+### IronTrack (Towards Failure) · [Code](https://github.com/Aziz481450/towardsfaillure)
+
+Plateforme de musculation full-stack : programmes d'entraînement, journal de séances, records personnels et statistiques.
+
+- API REST ASP.NET Core 8 avec JWT, rôles User / Coach / Admin et MongoDB.
+- Frontend React 19 + TypeScript en 5 langues, avec RTL pour l'arabe.
+- Détection automatique des records personnels et estimation du 1RM (formule d'Epley), Docker Compose et Render.
+
+`React` `TypeScript` `ASP.NET Core 8` `MongoDB` `Docker` `Render`
+
+### Autres projets
+
+- **BiblioWeb** · [Code](https://github.com/Aziz481450/BiblioWeb) · [Démo](https://biblio-web-gamma.vercel.app) : gestion de bibliothèque Flask + SQLite avec chatbot Gemini et mode local hors ligne.
+- **Centre Malek** · [Code](https://github.com/Aziz481450/centre.malek) · [Démo](https://centremalek.vercel.app) : site vitrine multilingue FR / EN / AR pour un centre de formation, React + Vite + Tailwind.
+- **Palestine Solidarity** · [Démo](https://palestin.vercel.app) : plateforme de collecte de dons responsive (HTML/CSS/JS).
+- **BudgetFlow** : gestion de finances personnelles en PHP 8.3 (MVC, PostgreSQL 16, Docker, Chart.js) avec assistant Ollama branché sur les transactions réelles. Code non public.
+- **Shoply** : e-commerce d'accessoires Bluetooth et mobiles (React, Express, PostgreSQL), back-office, messagerie temps réel et assistant IA. Dépôt privé.
+
+## Compétences
+
+- **Langages** : Python · JavaScript · TypeScript · PHP · C# · Java · C++ · SQL
+- **Frontend** : React · Vite · Tailwind CSS · Bootstrap · HTML5 · CSS3
+- **Backend** : Django · Node.js / Express · ASP.NET Core · PHP MVC · API REST
+- **Bases de données** : PostgreSQL · MongoDB · MySQL · SQLite
+- **IA appliquée** : Ollama · API Gemini · chatbots contextuels
+- **DevOps & sécurité** : Docker · Nginx · Git / GitHub · PythonAnywhere · Render · JWT · bcrypt · CSRF
 
 ## Expérience
 
-- **Développeur Full-Stack — Stage PFE** · Startup, plateforme de planification de chantiers *(2024–2025)*
-  Interfaces React, services backend Node.js/Express, API REST sécurisées, environnement Agile.
-- **Stagiaire Développeur Web** · Poste Tunisienne *(janv.–févr. 2024)*
-  Plateforme web de gestion des colis, base de données MySQL, génération automatique de factures.
-- **Stagiaire Technicien Réseau** · Centre Telecom *(janv.–févr. 2023)*
-  Surveillance des infrastructures réseau nationales et internationales, assistance à la résolution d'incidents.
+- **Karriery · Développeur Full-Stack (stage)** · 2026–présent, Tunis — plateforme carrière / CV en binôme, convention ITEAM Université.
+- **Planification de chantiers · Développeur Full-Stack (stage PFE)** · 2024–2025 — interfaces React, services Node.js / Express, API REST sécurisées, optimisation de la base de données.
+- **Poste Tunisienne · Stagiaire Développeur Web** · janv.–févr. 2024 — gestion des colis et facturation automatique (MySQL).
+- **Centre Telecom · Stagiaire Technicien Réseau** · janv.–févr. 2023 — surveillance des infrastructures réseau et analyse des performances.
 
 ## Formation & certifications
 
-- **Cycle Ingénieur Informatique** (cours du soir) — ITEAM Université *(2025 – présent)*
-- **Licence en Développement des Systèmes d'Information** — ISET Zaghouan *(2022–2025)*
-- **PCAP** — Certified Associate in Python Programming · Python Institute
-- **PCEP** — Certified Entry-Level Python Programmer · Python Institute
+- **Cycle ingénieur informatique** (cours du soir) · ITEAM Université · 2025–présent
+- **Licence en Développement des Systèmes d'Information** · ISET Zaghouan · 2022–2025
+- **Baccalauréat Informatique** · Lycée Montfleury · 2021–2022
+- **PCAP & PCEP** · Python Institute
+- **Python Essentials 1 & 2** · Cisco Networking Academy / OpenEDG Python Institute · 2026 · [Badge 1](./certifications/Python-Essentials-1-Cisco.pdf) · [Badge 2](./certifications/Python-Essentials-2-Cisco.pdf)
+- **AI Foundation Microcredential (AIFM)** · Certiprof · nov. 2026
 
-## Langues
-
-Arabe (langue maternelle) · Français (intermédiaire) · Anglais (professionnel)
+**Langues** : Arabe (maternel) · Français (intermédiaire) · Anglais (professionnel)
 
 ---
 
-📫 Mes projets sont dans les dépôts ci-dessous — n'hésitez pas à les explorer ou à me contacter pour un stage ou une collaboration.
+Ouvert aux opportunités de stage, d'alternance et de master en ingénierie logicielle et IA appliquée. Écrivez-moi à [mohamedazizbenhmida04@gmail.com](mailto:mohamedazizbenhmida04@gmail.com) ou sur [LinkedIn](https://www.linkedin.com/in/mohamed-aziz-benhamida-b795b633b/).
